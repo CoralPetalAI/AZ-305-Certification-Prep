@@ -12,10 +12,17 @@ A **Petal Exam Prep** program from the Coral Petal AI Academy. You join Coral Pe
 This repository becomes your lab workspace for the whole program: the setup guide, the Nexa Air lab files and the
 learner resources arrive here before the first lessons open.
 
+## Course structure
+
+[AZ-305 - Designing Microsoft Azure Infrastructure Solutions Certification Prep - Course Structure.pdf](AZ-305%20-%20Designing%20Microsoft%20Azure%20Infrastructure%20Solutions%20Certification%20Prep%20-%20Course%20Structure.pdf) lists every course, module and lesson, with the quizzes,
+projects and final exam, in the order you take them.
+
 ## Repository layout
 
 ```
 README.md                     this file
+AZ-305 - Designing Microsoft Azure Infrastructure Solutions Certification Prep - Course Structure.pdf
+                              every course, module and lesson, with the quizzes, projects and final exam
 .gitignore                    keeps generated data out of GitHub
 assets/                       logos for this README
 ```
